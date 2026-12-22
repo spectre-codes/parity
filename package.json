@@ -1,0 +1,29 @@
+{
+  "name": "parity",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "node --test test/*.test.ts",
+    "sim": "node sim/run.ts",
+    "check": "python3 -I sim/checker.py",
+    "build": "vite build --logLevel warn && rolldown server/index.ts --file src/index.js --format esm --platform node --external @forge/api --external @forge/sql --external @forge/resolver --log-level warn"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/bridge": "^7.5.1",
+    "@forge/react": "^12.6.2",
+    "@forge/resolver": "^2.0.2",
+    "@forge/sql": "^4.0.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

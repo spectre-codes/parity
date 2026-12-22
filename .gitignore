@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.env*
+*.log
+.DS_Store
+sim/out/
+src/index.js
+LIVE_CHECK_PROMPT.md
+PARITY_EXECUTION.md
+SESSION1_PROMPT.md
+SESSION1_REVIEW.md
+SESSION3_PROMPT.md
+*_PROMPT.md
+*_REVIEW.md

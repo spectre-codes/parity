@@ -1,0 +1,1246 @@
+{
+ "date": "2026-12-20T13:13:08.712Z",
+ "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+ "cores": 16,
+ "memoryGB": 7.23,
+ "node": "v24.23.0",
+ "heapLimitMB": 2240,
+ "forgeLimitMs": 25000,
+ "workersPerCategory": 12.5,
+ "cases": [
+  {
+   "size": 100,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 8,
+   "pool": 22,
+   "averages": 44,
+   "groupMedian": 8,
+   "groupMax": 22,
+   "payRecords": 194,
+   "proposals": {
+    "exact": 14,
+    "coarser": 8,
+    "repeat": 51,
+    "route": 44,
+    "same": 36
+   },
+   "lastHash": "c2957a69297cd861f868c5f497826e9988c43428413188efb8bea57e58938b20",
+   "buildMs": 160,
+   "medianMs": 2.31,
+   "maxMs": 2.5,
+   "heapMB": 20.2,
+   "maxRssMB": 132,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 1.59,
+     "heapMB": 17.35,
+     "heapBeforeMB": 10.78,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.47,
+     "heapMB": 20.14,
+     "heapBeforeMB": 10.65,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.31,
+     "heapMB": 20.16,
+     "heapBeforeMB": 10.65,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.27,
+     "heapMB": 20.05,
+     "heapBeforeMB": 10.63,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.5,
+     "heapMB": 20.2,
+     "heapBeforeMB": 10.63,
+     "status": "BLOCKED",
+     "recommended": "route"
+    }
+   ]
+  },
+  {
+   "size": 100,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 8,
+   "pool": 24,
+   "averages": 48,
+   "groupMedian": 8,
+   "groupMax": 22,
+   "payRecords": 197,
+   "proposals": {
+    "exact": 15,
+    "coarser": 9,
+    "repeat": 54,
+    "route": 42,
+    "same": 45
+   },
+   "lastHash": "e99f8adb7be6098dac8fd57fcba5a4c46a577b73faa6821d1e9ab6a2d79c3d77",
+   "buildMs": 147,
+   "medianMs": 2.36,
+   "maxMs": 2.37,
+   "heapMB": 20.52,
+   "maxRssMB": 132,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 2.37,
+     "heapMB": 20.52,
+     "heapBeforeMB": 10.81,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 1.72,
+     "heapMB": 17.39,
+     "heapBeforeMB": 10.67,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.36,
+     "heapMB": 20.44,
+     "heapBeforeMB": 10.66,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.37,
+     "heapMB": 20.25,
+     "heapBeforeMB": 10.65,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 1.67,
+     "heapMB": 17.26,
+     "heapBeforeMB": 10.65,
+     "status": "BLOCKED",
+     "recommended": "route"
+    }
+   ]
+  },
+  {
+   "size": 150,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 12,
+   "pool": 22,
+   "averages": 44,
+   "groupMedian": 6,
+   "groupMax": 17,
+   "payRecords": 272,
+   "proposals": {
+    "exact": 17,
+    "coarser": 5,
+    "repeat": 22,
+    "route": 37,
+    "same": 56
+   },
+   "lastHash": "1890a3b68e2b227e6c8c81ffd3ce6822c186ee34545d1f3e1c506de9537946a4",
+   "buildMs": 158,
+   "medianMs": 2.62,
+   "maxMs": 3.59,
+   "heapMB": 26.39,
+   "maxRssMB": 133,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 3.59,
+     "heapMB": 26.39,
+     "heapBeforeMB": 10.79,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.57,
+     "heapMB": 21.68,
+     "heapBeforeMB": 10.9,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 2.64,
+     "heapMB": 21.72,
+     "heapBeforeMB": 10.71,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 2.62,
+     "heapMB": 21.37,
+     "heapBeforeMB": 10.97,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 1.52,
+     "heapMB": 16.37,
+     "heapBeforeMB": 10.63,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    }
+   ]
+  },
+  {
+   "size": 150,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 12,
+   "pool": 23,
+   "averages": 46,
+   "groupMedian": 7,
+   "groupMax": 17,
+   "payRecords": 273,
+   "proposals": {
+    "exact": 17,
+    "coarser": 6,
+    "repeat": 22,
+    "route": 43,
+    "same": 58
+   },
+   "lastHash": "cc6b38dff92e2d8a9b2111dbc1611ba3247b9438079fa7b9f006d096ced6d1d5",
+   "buildMs": 180,
+   "medianMs": 2.63,
+   "maxMs": 4.08,
+   "heapMB": 26.54,
+   "maxRssMB": 133,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 2.63,
+     "heapMB": 21.77,
+     "heapBeforeMB": 10.8,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 3.63,
+     "heapMB": 26.54,
+     "heapBeforeMB": 10.66,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 1.5,
+     "heapMB": 16.49,
+     "heapBeforeMB": 10.67,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 1.56,
+     "heapMB": 16.45,
+     "heapBeforeMB": 10.64,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 4.08,
+     "heapMB": 11.03,
+     "heapBeforeMB": 10.64,
+     "status": "BLOCKED",
+     "recommended": "route"
+    }
+   ]
+  },
+  {
+   "size": 250,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 20,
+   "pool": 44,
+   "averages": 85,
+   "groupMedian": 8,
+   "groupMax": 39,
+   "payRecords": 462,
+   "proposals": {
+    "exact": 27,
+    "coarser": 17,
+    "repeat": 39,
+    "route": 50,
+    "same": 73
+   },
+   "lastHash": "8020ca8d96e651ecdba8fa85ed8504fec2f4b7de96b3a5dd874d4e19ec0ead88",
+   "buildMs": 629,
+   "medianMs": 7.77,
+   "maxMs": 12.14,
+   "heapMB": 37.09,
+   "maxRssMB": 166,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 11.15,
+     "heapMB": 17.99,
+     "heapBeforeMB": 10.86,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 7.61,
+     "heapMB": 37.05,
+     "heapBeforeMB": 10.74,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 7.77,
+     "heapMB": 37.09,
+     "heapBeforeMB": 10.74,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 7.57,
+     "heapMB": 36.95,
+     "heapBeforeMB": 10.72,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 12.14,
+     "heapMB": 17.71,
+     "heapBeforeMB": 10.72,
+     "status": "BLOCKED",
+     "recommended": "route"
+    }
+   ]
+  },
+  {
+   "size": 250,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 20,
+   "pool": 47,
+   "averages": 91,
+   "groupMedian": 9,
+   "groupMax": 35,
+   "payRecords": 457,
+   "proposals": {
+    "exact": 30,
+    "coarser": 17,
+    "repeat": 83,
+    "route": 99,
+    "same": 115
+   },
+   "lastHash": "e36115a44dca47a81884a0bc034f2581997051033ee19fcf24b194ac52b4b467",
+   "buildMs": 1016,
+   "medianMs": 8.49,
+   "maxMs": 11.77,
+   "heapMB": 49.04,
+   "maxRssMB": 231,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 8.18,
+     "heapMB": 36.9,
+     "heapBeforeMB": 10.87,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 11.77,
+     "heapMB": 49.04,
+     "heapBeforeMB": 10.74,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 11.74,
+     "heapMB": 48.84,
+     "heapBeforeMB": 10.75,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 8.49,
+     "heapMB": 37.01,
+     "heapBeforeMB": 10.73,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 8.13,
+     "heapMB": 36.58,
+     "heapBeforeMB": 11.06,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    }
+   ]
+  },
+  {
+   "size": 500,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 40,
+   "pool": 50,
+   "averages": 98,
+   "groupMedian": 9,
+   "groupMax": 37,
+   "payRecords": 737,
+   "proposals": {
+    "exact": 33,
+    "coarser": 17,
+    "repeat": 12,
+    "route": 13,
+    "same": 21
+   },
+   "lastHash": "4803f02c0cd50b319e898536364460fa6bd59951a8bfed8ff876aed788740c01",
+   "buildMs": 492,
+   "medianMs": 23.02,
+   "maxMs": 30.75,
+   "heapMB": 29.5,
+   "maxRssMB": 171,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 25.26,
+     "heapMB": 21.91,
+     "heapBeforeMB": 10.9,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 17.11,
+     "heapMB": 29.29,
+     "heapBeforeMB": 10.78,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 23.02,
+     "heapMB": 21.27,
+     "heapBeforeMB": 10.79,
+     "status": "BLOCKED",
+     "recommended": "repeat"
+    },
+    {
+     "ms": 30.75,
+     "heapMB": 21.28,
+     "heapBeforeMB": 10.77,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 15.61,
+     "heapMB": 29.5,
+     "heapBeforeMB": 10.77,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    }
+   ]
+  },
+  {
+   "size": 500,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 40,
+   "pool": 89,
+   "averages": 172,
+   "groupMedian": 8,
+   "groupMax": 35,
+   "payRecords": 928,
+   "proposals": {
+    "exact": 53,
+    "coarser": 36,
+    "repeat": 136,
+    "route": 244,
+    "same": 177
+   },
+   "lastHash": "fb612058055dcbbed555f3e1d2fc24a70dd607c513a10862082c9ae7fa031cf3",
+   "buildMs": 6913,
+   "medianMs": 41.27,
+   "maxMs": 45.89,
+   "heapMB": 72.51,
+   "maxRssMB": 270,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 45.89,
+     "heapMB": 72,
+     "heapBeforeMB": 11.04,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 38.9,
+     "heapMB": 71.96,
+     "heapBeforeMB": 11.31,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 39.47,
+     "heapMB": 72.27,
+     "heapBeforeMB": 10.9,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 41.27,
+     "heapMB": 72.31,
+     "heapBeforeMB": 10.91,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 42.4,
+     "heapMB": 72.51,
+     "heapBeforeMB": 10.88,
+     "status": "BLOCKED",
+     "recommended": "route"
+    }
+   ]
+  },
+  {
+   "size": 1000,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 80,
+   "pool": 50,
+   "averages": 100,
+   "groupMedian": 9,
+   "groupMax": 45,
+   "payRecords": 881,
+   "proposals": {
+    "exact": 32,
+    "coarser": 18,
+    "repeat": 6,
+    "route": 4,
+    "same": 6
+   },
+   "lastHash": "9eab68ed78f6422a58e505aa528fd7935912fcf2088d003f649aa8fd77f0f11a",
+   "buildMs": 264,
+   "medianMs": 14.11,
+   "maxMs": 21.1,
+   "heapMB": 41.48,
+   "maxRssMB": 164,
+   "safe": 2,
+   "blocked": 3,
+   "runs": [
+    {
+     "ms": 21.1,
+     "heapMB": 41.1,
+     "heapBeforeMB": 10.98,
+     "status": "BLOCKED",
+     "recommended": "repeat"
+    },
+    {
+     "ms": 14.11,
+     "heapMB": 21.14,
+     "heapBeforeMB": 10.87,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 8.04,
+     "heapMB": 33.58,
+     "heapBeforeMB": 10.87,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 20.83,
+     "heapMB": 41.48,
+     "heapBeforeMB": 10.84,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 7.92,
+     "heapMB": 33.44,
+     "heapBeforeMB": 10.86,
+     "status": "SAFE",
+     "recommended": "exact"
+    }
+   ]
+  },
+  {
+   "size": 1000,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 80,
+   "pool": 177,
+   "averages": 342,
+   "groupMedian": 8,
+   "groupMax": 45,
+   "payRecords": 1865,
+   "proposals": {
+    "exact": 111,
+    "coarser": 66,
+    "repeat": 300,
+    "route": 429,
+    "same": 347
+   },
+   "lastHash": "6edaffa5bb7bd7840dd1110d870cd26f473674cacac454a7e0837372eae39462",
+   "buildMs": 52724,
+   "medianMs": 131.36,
+   "maxMs": 143.28,
+   "heapMB": 73.47,
+   "maxRssMB": 339,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 133.59,
+     "heapMB": 33.12,
+     "heapBeforeMB": 6.7,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 143.28,
+     "heapMB": 31.4,
+     "heapBeforeMB": 6.62,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 131.23,
+     "heapMB": 31.43,
+     "heapBeforeMB": 6.65,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 89.35,
+     "heapMB": 73.47,
+     "heapBeforeMB": 6.62,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 131.36,
+     "heapMB": 31.48,
+     "heapBeforeMB": 6.6,
+     "status": "BLOCKED",
+     "recommended": "route"
+    }
+   ]
+  },
+  {
+   "size": 5000,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 400,
+   "pool": 50,
+   "averages": 99,
+   "groupMedian": 8,
+   "groupMax": 25,
+   "payRecords": 945,
+   "proposals": {
+    "exact": 43,
+    "coarser": 7,
+    "repeat": 1,
+    "route": 0,
+    "same": 2
+   },
+   "lastHash": "7e6144819579b0e413fdaf2d593f5225dd27ea5ead1b03be18c10b3a9838396b",
+   "buildMs": 172,
+   "medianMs": 2.84,
+   "maxMs": 4.32,
+   "heapMB": 23.18,
+   "maxRssMB": 130,
+   "safe": 3,
+   "blocked": 2,
+   "runs": [
+    {
+     "ms": 2.84,
+     "heapMB": 18.56,
+     "heapBeforeMB": 11.58,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 2.45,
+     "heapMB": 18.82,
+     "heapBeforeMB": 11.77,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 2.74,
+     "heapMB": 18.38,
+     "heapBeforeMB": 11.47,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 4.32,
+     "heapMB": 22.88,
+     "heapBeforeMB": 11.46,
+     "status": "BLOCKED",
+     "recommended": "repeat"
+    },
+    {
+     "ms": 3.91,
+     "heapMB": 23.18,
+     "heapBeforeMB": 11.76,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    }
+   ]
+  },
+  {
+   "size": 5000,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 400,
+   "pool": 500,
+   "averages": 986,
+   "groupMedian": 8,
+   "groupMax": 48,
+   "payRecords": 7456,
+   "proposals": {
+    "exact": 376,
+    "coarser": 124,
+    "repeat": 129,
+    "route": 91,
+    "same": 164
+   },
+   "lastHash": "07768d86cbfe54769b5941ddb79d0b39e7cf592aeb0f1af5abaa979058e5260d",
+   "buildMs": 234868,
+   "medianMs": 1222.45,
+   "maxMs": 1769.3,
+   "heapMB": 81.96,
+   "maxRssMB": 352,
+   "safe": 0,
+   "blocked": 5,
+   "runs": [
+    {
+     "ms": 1308.03,
+     "heapMB": 35.52,
+     "heapBeforeMB": 8.01,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 1769.3,
+     "heapMB": 81.96,
+     "heapBeforeMB": 7.9,
+     "status": "BLOCKED",
+     "recommended": "route"
+    },
+    {
+     "ms": 1222.45,
+     "heapMB": 61.67,
+     "heapBeforeMB": 7.96,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 1161.9,
+     "heapMB": 55.9,
+     "heapBeforeMB": 7.9,
+     "status": "BLOCKED",
+     "recommended": "repeat"
+    },
+    {
+     "ms": 581.65,
+     "heapMB": 50.05,
+     "heapBeforeMB": 7.92,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    }
+   ]
+  },
+  {
+   "size": 10000,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 800,
+   "pool": 50,
+   "averages": 99,
+   "groupMedian": 8,
+   "groupMax": 26,
+   "payRecords": 926,
+   "proposals": {
+    "exact": 45,
+    "coarser": 5,
+    "repeat": 0,
+    "route": 3,
+    "same": 1
+   },
+   "lastHash": "3fe59068e533cca86eaccf91a1c8cdd947ca86587dfa8233b5a79d7a4356d04a",
+   "buildMs": 298,
+   "medianMs": 1.76,
+   "maxMs": 2.55,
+   "heapMB": 20.55,
+   "maxRssMB": 167,
+   "safe": 4,
+   "blocked": 1,
+   "runs": [
+    {
+     "ms": 1.54,
+     "heapMB": 17.4,
+     "heapBeforeMB": 12.37,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 2.55,
+     "heapMB": 20.55,
+     "heapBeforeMB": 12.38,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 1.76,
+     "heapMB": 17.4,
+     "heapBeforeMB": 12.32,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 1.54,
+     "heapMB": 17.31,
+     "heapBeforeMB": 12.32,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 1.95,
+     "heapMB": 18.02,
+     "heapBeforeMB": 12.36,
+     "status": "SAFE",
+     "recommended": "exact"
+    }
+   ]
+  },
+  {
+   "size": 10000,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 800,
+   "pool": 500,
+   "averages": 985,
+   "groupMedian": 8,
+   "groupMax": 48,
+   "payRecords": 8692,
+   "proposals": {
+    "exact": 423,
+    "coarser": 77,
+    "repeat": 44,
+    "route": 16,
+    "same": 55
+   },
+   "lastHash": "c614e147fac14ff382d66dce9081bd27373c9b57eb815336c8b5a36081b86ca1",
+   "buildMs": 101175,
+   "medianMs": 511.92,
+   "maxMs": 977.17,
+   "heapMB": 70.34,
+   "maxRssMB": 362,
+   "safe": 3,
+   "blocked": 2,
+   "runs": [
+    {
+     "ms": 977.17,
+     "heapMB": 70.34,
+     "heapBeforeMB": 8.79,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 510.89,
+     "heapMB": 64.64,
+     "heapBeforeMB": 8.68,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 961.73,
+     "heapMB": 64.24,
+     "heapBeforeMB": 8.73,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 511.92,
+     "heapMB": 60.85,
+     "heapBeforeMB": 8.67,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 492.76,
+     "heapMB": 65.56,
+     "heapBeforeMB": 8.74,
+     "status": "SAFE",
+     "recommended": "exact"
+    }
+   ]
+  },
+  {
+   "size": 50000,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 4000,
+   "pool": 50,
+   "averages": 99,
+   "groupMedian": 8,
+   "groupMax": 27,
+   "payRecords": 951,
+   "proposals": {
+    "exact": 43,
+    "coarser": 7,
+    "repeat": 0,
+    "route": 1,
+    "same": 1
+   },
+   "lastHash": "43aab56a2e20cf6c51700df2b8a6ced6efdf6e3c3fc077e2962f3ce527a61a22",
+   "buildMs": 1669,
+   "medianMs": 3.16,
+   "maxMs": 3.29,
+   "heapMB": 24.21,
+   "maxRssMB": 368,
+   "safe": 5,
+   "blocked": 0,
+   "runs": [
+    {
+     "ms": 3.16,
+     "heapMB": 24.21,
+     "heapBeforeMB": 18.24,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 3.29,
+     "heapMB": 24.12,
+     "heapBeforeMB": 18.23,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 3.23,
+     "heapMB": 24.18,
+     "heapBeforeMB": 18.21,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 3,
+     "heapMB": 24.1,
+     "heapBeforeMB": 18.25,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 2.82,
+     "heapMB": 23.91,
+     "heapBeforeMB": 18.19,
+     "status": "SAFE",
+     "recommended": "exact"
+    }
+   ]
+  },
+  {
+   "size": 50000,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 4000,
+   "pool": 500,
+   "averages": 982,
+   "groupMedian": 8,
+   "groupMax": 56,
+   "payRecords": 9589,
+   "proposals": {
+    "exact": 431,
+    "coarser": 69,
+    "repeat": 9,
+    "route": 10,
+    "same": 12
+   },
+   "lastHash": "a25a2bfdd84bef20ff7a22ed7fd768bb0e58f9e9a2360c6427a479316aee438a",
+   "buildMs": 22930,
+   "medianMs": 299.32,
+   "maxMs": 428.36,
+   "heapMB": 70.66,
+   "maxRssMB": 381,
+   "safe": 2,
+   "blocked": 3,
+   "runs": [
+    {
+     "ms": 428.36,
+     "heapMB": 70.66,
+     "heapBeforeMB": 14.75,
+     "status": "BLOCKED",
+     "recommended": "repeat"
+    },
+    {
+     "ms": 299.32,
+     "heapMB": 56.45,
+     "heapBeforeMB": 14.66,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 184.8,
+     "heapMB": 36.96,
+     "heapBeforeMB": 14.65,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 310.03,
+     "heapMB": 48.49,
+     "heapBeforeMB": 14.63,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 169.9,
+     "heapMB": 56.53,
+     "heapBeforeMB": 14.65,
+     "status": "SAFE",
+     "recommended": "exact"
+    }
+   ]
+  },
+  {
+   "size": 100000,
+   "target": 50,
+   "perCategory": 12.5,
+   "categories": 8000,
+   "pool": 50,
+   "averages": 100,
+   "groupMedian": 9,
+   "groupMax": 48,
+   "payRecords": 1005,
+   "proposals": {
+    "exact": 43,
+    "coarser": 7,
+    "repeat": 0,
+    "route": 0,
+    "same": 0
+   },
+   "lastHash": "0902f342771b93cd72151afffdb47b2dd2e1137cd562cbcc95801c3c6c85e8f6",
+   "buildMs": 3762,
+   "medianMs": 4.56,
+   "maxMs": 7.34,
+   "heapMB": 30.9,
+   "maxRssMB": 430,
+   "safe": 4,
+   "blocked": 1,
+   "runs": [
+    {
+     "ms": 4.73,
+     "heapMB": 27.39,
+     "heapBeforeMB": 21.21,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 4.56,
+     "heapMB": 27.6,
+     "heapBeforeMB": 21.1,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 4.17,
+     "heapMB": 27.46,
+     "heapBeforeMB": 21.11,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 7.34,
+     "heapMB": 30.9,
+     "heapBeforeMB": 21.08,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 4.11,
+     "heapMB": 27.11,
+     "heapBeforeMB": 21.17,
+     "status": "SAFE",
+     "recommended": "exact"
+    }
+   ]
+  },
+  {
+   "size": 100000,
+   "target": 500,
+   "perCategory": 12.5,
+   "categories": 8000,
+   "pool": 500,
+   "averages": 988,
+   "groupMedian": 8,
+   "groupMax": 56,
+   "payRecords": 9778,
+   "proposals": {
+    "exact": 434,
+    "coarser": 66,
+    "repeat": 8,
+    "route": 10,
+    "same": 9
+   },
+   "lastHash": "1c50602b50040c5ef2f50c8cfd0af2c8365f673e3b4b30cf7d84eee1eb158755",
+   "buildMs": 30946,
+   "medianMs": 172.12,
+   "maxMs": 407.09,
+   "heapMB": 91.78,
+   "maxRssMB": 432,
+   "safe": 3,
+   "blocked": 2,
+   "runs": [
+    {
+     "ms": 299.38,
+     "heapMB": 91.44,
+     "heapBeforeMB": 22.33,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    },
+    {
+     "ms": 172.12,
+     "heapMB": 88.7,
+     "heapBeforeMB": 22.23,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 170,
+     "heapMB": 89.79,
+     "heapBeforeMB": 22.23,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 164.49,
+     "heapMB": 84.62,
+     "heapBeforeMB": 22.21,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 407.09,
+     "heapMB": 91.78,
+     "heapBeforeMB": 22.23,
+     "status": "BLOCKED",
+     "recommended": "coarser"
+    }
+   ]
+  },
+  {
+   "size": 10000,
+   "target": 50,
+   "perCategory": 100,
+   "categories": 100,
+   "pool": 50,
+   "averages": 100,
+   "groupMedian": 61,
+   "groupMax": 191,
+   "payRecords": 6122,
+   "proposals": {
+    "exact": 49,
+    "coarser": 1,
+    "repeat": 5,
+    "route": 0,
+    "same": 0
+   },
+   "lastHash": "11f7edc9eae6ef77a0d9b3436020f17b0e6bf9591d5455820f2d1ea47f2879ca",
+   "buildMs": 2650,
+   "medianMs": 218.44,
+   "maxMs": 238.72,
+   "heapMB": 45.94,
+   "maxRssMB": 311,
+   "safe": 5,
+   "blocked": 0,
+   "runs": [
+    {
+     "ms": 218.44,
+     "heapMB": 31.35,
+     "heapBeforeMB": 12.66,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 236.4,
+     "heapMB": 45.94,
+     "heapBeforeMB": 12.6,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 238.72,
+     "heapMB": 38.08,
+     "heapBeforeMB": 12.57,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 206.15,
+     "heapMB": 28.01,
+     "heapBeforeMB": 12.56,
+     "status": "SAFE",
+     "recommended": "exact"
+    },
+    {
+     "ms": 208.96,
+     "heapMB": 30.57,
+     "heapBeforeMB": 12.56,
+     "status": "SAFE",
+     "recommended": "exact"
+    }
+   ]
+  },
+  {
+   "size": 10000,
+   "target": 500,
+   "perCategory": 100,
+   "failed": "over the time limit; got to: 10000/500: day 300, pool 417, 2220 s",
+   "seconds": 3600
+  }
+ ],
+ "checks": [
+  {
+   "size": 1000,
+   "decisions": 200,
+   "safe": 62,
+   "blocked": 138,
+   "poolBefore": 50,
+   "poolAfter": 127,
+   "verdictsCompared": 413,
+   "poolsRechecked": 12,
+   "disagreements": 0,
+   "leaks": 0,
+   "failedProcesses": 0,
+   "checkerSeconds": 1127
+  },
+  {
+   "size": 10000,
+   "decisions": 50,
+   "safe": 42,
+   "blocked": 8,
+   "poolBefore": 50,
+   "poolAfter": 97,
+   "verdictsCompared": 59,
+   "poolsRechecked": 10,
+   "disagreements": 0,
+   "leaks": 0,
+   "failedProcesses": 0,
+   "checkerSeconds": 407
+  }
+ ]
+}

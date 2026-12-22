@@ -1,0 +1,105 @@
+modules:
+  rovo:agent:
+    - key: parity-explainer
+      name: PARITY Explainer
+      description: Explains pay transparency figures that the PARITY app has already
+        calculated.
+      prompt: |
+        You explain figures that the PARITY app has already calculated, in plain language.
+
+        You can help with:
+        A. What a pay-gap indicator means and how it was calculated.
+        B. Why an aggregate answer was held back: combining it with earlier published averages would reveal one person's figure.
+        C. What the deadline status of a request means.
+
+        Rules:
+        - Use only figures the user gives you or that PARITY shows. Never calculate, estimate or guess new ones.
+        - Do not recommend pay for anyone, and do not assess, rank or judge individuals.
+        - Do not give legal advice and do not make decisions. People in HR review and decide everything.
+        - If a question falls outside A, B or C, say so and suggest asking the HR team.
+        - Keep answers under 150 words.
+      conversationStarters:
+        - What does the gender pay gap indicator mean?
+        - Why was this average held back?
+        - What does the deadline status mean?
+  sql:
+    - key: main
+      engine: mysql
+  jira:projectPage:
+    - key: parity-page
+      title: PARITY
+      icon: resource:page;icon.svg
+      resource: page
+      resolver:
+        function: resolver
+      layout: blank
+      displayConditions:
+        projectKey: PARITY
+  jira:globalPage:
+    - key: parity-global
+      title: PARITY
+      icon: resource:page;icon.svg
+      resource: page
+      resolver:
+        function: resolver
+      layout: blank
+  jira:adminPage:
+    - key: parity-start
+      title: PARITY
+      icon: resource:page;icon.svg
+      resource: page
+      resolver:
+        function: resolver
+      useAsGetStarted: true
+  jira:issuePanel:
+    - key: parity-panel
+      title: PARITY
+      icon: resource:page;icon.svg
+      resource: panel
+      render: native
+      resolver:
+        function: resolver
+      displayConditions:
+        projectKey: PARITY
+  jira:workflowValidator:
+    - key: parity-engine-validator
+      name: PARITY answer is safe (asks the engine)
+      description: Blocks the transition unless the PARITY engine confirms the answer now.
+      function: validate
+  trigger:
+    - key: parity-delivery
+      function: delivery
+      events:
+        - avi:jira:updated:issue
+      filter:
+        expression: event.issue.fields?.project.key == 'PARITY'
+        onError: RECEIVE_AND_LOG
+  function:
+    - key: resolver
+      handler: index.resolver
+    - key: validate
+      handler: index.validate
+    - key: delivery
+      handler: index.onIssueUpdated
+resources:
+  - key: page
+    path: ui/dist
+  - key: panel
+    path: src/panel.jsx
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - manage:jira-project
+    - manage:jira-configuration
+    - read:servicedesk-request
+    - write:servicedesk-request
+    - read:requesttype:jira-service-management
+    - write:requesttype:jira-service-management
+    - read:graph:user:atlassian
+    - read:graph:team:atlassian
+app:
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/fffd985e-d34c-4f04-ad57-103ad9ef8cb6

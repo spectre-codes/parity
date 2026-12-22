@@ -1,0 +1,43 @@
+/* The stage keeps its own dark palette in both Jira themes. Spacing and type come from style.css. */
+.stage { --ink: #11131c; --text: #f4f5fa; --dim: #a9afc4; --one: #3d4f86; --two: #6f86c9; --hot: #ff5a47; --calm: #5fd6a4; --lane: 96px; --focus: #8fb8f6;
+  background: radial-gradient(120% 90% at 85% 100%, #24304f 0%, var(--ink) 62%); color: var(--text); border-radius: var(--radius); padding: var(--s-4) var(--s-4) var(--s-3); margin-top: var(--s-3); overflow: hidden; transition: background-color .6s; }
+.stage h1 { font-size: clamp(24px, 3.6vw, var(--t-figure)); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 var(--s-2); text-wrap: balance; }
+.stage small { color: var(--dim); } .caption { color: var(--dim); font-size: var(--t-strong); line-height: 24px; max-width: var(--measure); min-height: 48px; margin: 0 0 var(--s-2); }
+.lane { display: grid; grid-template-columns: 192px minmax(0, 1fr); gap: var(--s-2); align-items: center; height: var(--lane); }
+.who strong { display: block; font-size: var(--t-title); line-height: 28px; font-variant-numeric: tabular-nums; }
+.track { position: relative; display: grid; gap: 3px; height: 64px; transition: transform .9s cubic-bezier(.7, 0, .2, 1); }
+.block { display: grid; place-items: center; min-width: 0; border-radius: var(--radius-s); background: var(--one); font-size: var(--t-body); font-weight: 600; transition: opacity .5s, transform .9s cubic-bezier(.6, 0, .2, 1), background-color .5s, box-shadow .6s; }
+.two .block { background: var(--two); color: #0c0f1a; }
+/* Beat 0: only the first answer. Beat 1: the second arrives. */
+.lane.two .who, .lane.three .who { transition: opacity .5s; } [data-beat="0"] .lane.two .who, [data-beat="0"] .lane.three .who, [data-beat="1"] .lane.three .who { opacity: 0; }
+[data-beat="0"] .two .block { opacity: 0; transform: translateY(24px); }
+.one .block { animation: arrive .6s cubic-bezier(.2, .8, .2, 1) backwards; } .one .block:nth-child(2) { animation-delay: .08s; } .one .block:nth-child(3) { animation-delay: .16s; } .one .block:nth-child(4) { animation-delay: .24s; } .one .block:nth-child(5) { animation-delay: .32s; } .one .block:nth-child(6) { animation-delay: .4s; }
+@keyframes arrive { from { opacity: 0; transform: translateY(24px); } }
+/* Beat 2: the second total moves up onto the first; the five who stayed cancel. */
+[data-beat="2"] .two .track, [data-beat="3"] .two .track { transform: translateY(calc(var(--lane) * -1)); }
+[data-beat="2"] .two .block, [data-beat="3"] .two .block { opacity: 0; transition-delay: .9s !important; }
+[data-beat="2"] .one .block:not(.maria), [data-beat="3"] .one .block:not(.maria) { background: transparent; box-shadow: inset 0 0 0 1px #3b4262; color: #939bb8; text-decoration: line-through; transition-delay: 1s !important; }
+[data-beat="2"] .maria { background: var(--hot); color: #1d0805; transition-delay: 1.2s !important; }
+/* Beat 3: Maria's block falls into the result. */
+[data-beat="3"] .maria { background: var(--hot); color: #1d0805; transform: translateY(calc(var(--lane) * 2)); box-shadow: 0 0 44px #ff5a4788; transition-delay: 0s !important; }
+.track.result { display: block; } .leak, .nothing { position: absolute; inset: 0 18% 0 0; display: flex; flex-direction: column; justify-content: center; opacity: 0; transition: opacity .5s .4s; } .leak small { max-width: 52ch; }
+.leak strong { font-size: clamp(30px, 4.4vw, 46px); line-height: 1; color: var(--hot); font-variant-numeric: tabular-nums; letter-spacing: -.02em; } .nothing strong { font-size: var(--t-hero); line-height: 1.1; color: var(--calm); }
+[data-beat="3"] .leak, [data-beat="4"] .nothing { opacity: 1; }
+/* Beat 4: the shutter comes down over the second answer, and the stamp lands on it. */
+.shutter { position: absolute; inset: -4px; display: grid; place-items: center; border-radius: var(--radius-s); color: #fff; clip-path: inset(0 0 100% 0); transition: clip-path .45s cubic-bezier(.7, 0, .3, 1);
+  background: repeating-linear-gradient(0deg, #c3301f 0 10px, #b32917 10px 12px); }
+.shutter b { padding: 0 var(--s-2); border: 3px solid #fff; border-radius: var(--radius-s); background: #b32917; font-size: var(--t-hero); line-height: 48px; font-weight: 800; letter-spacing: .24em; text-indent: .24em; opacity: 0; transform: scale(1.6); }
+[data-beat="4"] .shutter { clip-path: inset(0); transition-delay: .7s; }
+[data-beat="4"] .shutter b { opacity: 1; transform: none; transition: opacity .15s 1.1s, transform .3s cubic-bezier(.3, 1.4, .5, 1) 1.1s; }
+.sum { border-top: 1px solid #ffffff24; margin-top: var(--s-1); padding-top: var(--s-2); min-height: 80px; } .stage .equation { font-size: var(--t-lead); line-height: 28px; margin: 0; display: flex; flex-wrap: wrap; gap: var(--s-half) var(--s-1); }
+.stage .equation span { opacity: .55; transition: opacity .5s, color .5s; } .stage .equation .on { opacity: 1; } .equation .hot { color: var(--hot); font-weight: 700; } .stage .proof-line { display: block; }
+/* Keeps its space from the start, so nothing below moves when the result appears. */
+.boundary { margin-top: var(--s-1); transition: opacity .5s; } .boundary[aria-hidden="true"] { opacity: 0; }
+.controls { display: flex; align-items: center; gap: var(--s-2); margin-top: var(--s-2); } .controls ol { list-style: none; display: flex; flex: 1; gap: var(--s-half); padding: 0; margin: 0; } .controls li { flex: 1; }
+.controls li button { width: 100%; text-align: left; font: inherit; font-size: var(--t-small); color: var(--dim); background: none; border: 0; border-top: 3px solid #ffffff2b; padding: var(--s-1) 0; cursor: pointer; } .controls li .past { border-color: var(--two); } .controls li [aria-current] { color: var(--text); font-weight: 600; } .controls li button:hover { color: var(--text); }
+.button.replay { background: #ffffff1f; border-color: transparent; color: var(--text); min-width: 96px; } .button.replay:hover { background: #ffffff33; } .button.replay.ended { background: var(--text); color: var(--ink); } .button.replay.ended:hover { background: #fff; }
+.after { margin: var(--s-2) 0 0; }
+.finding { font-size: var(--t-lead); line-height: 28px; max-width: var(--measure); margin: var(--s-2) 0; } .finding strong { color: var(--bad); } .finding .ok { color: var(--good); }
+.switch { display: inline-flex; background: var(--quiet); border-radius: 6px; padding: 2px; margin-top: var(--s-1); } .switch button { font: inherit; border: 0; background: none; color: var(--subtle); border-radius: var(--radius-s); padding: var(--s-half) var(--s-2); cursor: pointer; } .switch [aria-pressed="true"] { background: var(--raised); color: var(--text); font-weight: 600; box-shadow: 0 1px 2px #0003; }
+@media (max-width: 760px) { .stage { --lane: 136px; padding: var(--s-3) var(--s-2) var(--s-2); } .lane { grid-template-columns: minmax(0, 1fr); gap: var(--s-half); align-content: center; } .who { display: flex; gap: var(--s-1); align-items: baseline; } .who strong { font-size: var(--t-strong); } .block { font-size: 10px; } .caption { min-height: 72px; } .controls { flex-wrap: wrap; } .controls li button { font-size: 10px; } .leak, .nothing { right: 22%; top: 10px; justify-content: flex-start; } .leak strong, .nothing strong { font-size: var(--t-title); } .shutter b { font-size: var(--t-title); line-height: 40px; } .measured .queue { font-size: var(--t-small); } .measured .queue td, .measured .queue th { padding: var(--s-1) var(--s-half); } }
+.held { color: var(--calm); }
